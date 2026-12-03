@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বাংলার বন্ধন MATRIMONY</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,"Noto Sans Bengali",sans-serif;
+ background:#fff8f5;
+ color:#38252b;
+}
+header{
+ background:#8b173b;
+ color:white;
+ padding:18px 5%;
+ text-align:center;
+}
+header h1{margin:0;font-size:30px}
+header p{margin:8px 0 0}
+nav{
+ background:#5f102c;
+ padding:13px;
+ text-align:center;
+}
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:0 12px;
+ font-size:15px;
+}
+.hero{
+ text-align:center;
+ padding:65px 18px;
+ background:linear-gradient(135deg,#fce1e5,#fff0df);
+}
+.hero h2{font-size:34px;color:#8b173b}
+.hero p{font-size:18px;line-height:1.8}
+.btn{
+ display:inline-block;
+ background:#a51e4c;
+ color:white;
+ padding:13px 25px;
+ border-radius:25px;
+ text-decoration:none;
+ margin:10px;
+}
+.section{
+ padding:35px 18px;
+ text-align:center;
+}
+.section h2{color:#8b173b}
+.cards{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:18px;
+}
+.card{
+ background:white;
+ padding:25px;
+ width:280px;
+ border-radius:12px;
+ box-shadow:0 3px 15px #ddd;
+}
+.price{
+ font-size:30px;
+ color:#a51e4c;
+ font-weight:bold;
+}
+form{
+ max-width:500px;
+ margin:auto;
+ background:white;
+ padding:25px;
+ border-radius:12px;
+ box-shadow:0 3px 15px #ddd;
+ text-align:left;
+}
+input,select,textarea{
+ width:100%;
+ padding:12px;
+ margin:9px 0 15px;
+ border:1px solid #ddd;
+ border-radius:6px;
+}
+button{
+ background:#a51e4c;
+ color:white;
+ border:0;
+ padding:13px 25px;
+ border-radius:6px;
+ cursor:pointer;
+}
+footer{
+ background:#5f102c;
+ color:white;
+ text-align:center;
+ padding:25px;
+ line-height:1.8;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>বাংলার বন্ধন MATRIMONY</h1>
+<p>জীবনের নতুন সম্পর্কের সন্ধানে</p>
+</header>
+
+<nav>
+<a href="#home">হোম</a>
+<a href="#about">আমাদের কথা</a>
+<a href="#membership">সদস্যপদ</a>
+<a href="#register">নিবন্ধন</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>সম্পর্কের নতুন ঠিকানা</h2>
+<p>
+জীবনের সঠিক সঙ্গী খুঁজে পেতে
+আপনার পাশে বাংলার বন্ধন।
+<br>
+বিশ্বাস, ভালোবাসা ও পারিবারিক বন্ধনে
+গড়ে উঠুক নতুন জীবন।
+</p>
+<a class="btn" href="#register">আজই নিবন্ধন করুন</a>
+</section>
+
+<section class="section" id="about">
+<h2>আমাদের সম্পর্কে</h2>
+<p>
+বাংলার বন্ধন MATRIMONY একটি বিবাহ-সম্বন্ধ
+পরিচয় পরিষেবা।
+পরিবারের সম্মতি ও পারস্পরিক বোঝাপড়ার
+ভিত্তিতে উপযুক্ত জীবনসঙ্গী খুঁজে পেতে
+আমাদের এই উদ্যোগ।
+</p>
+<p><b>খবর সাঁকরাইল মিডিয়ার উদ্যোগ</b></p>
+</section>
+
+<section class="section" id="membership">
+<h2>সদস্যপদ</h2>
+<div class="cards">
+<div class="card">
+<h3>লাইফটাইম সদস্যপদ</h3>
+<div class="price">₹৫০০</div>
+<p>এককালীন রেজিস্ট্রেশন ফি</p>
+<p>আজীবন সদস্যপদ</p>
+<a class="btn" href="#register">নিবন্ধন করুন</a>
+</div>
+</div>
+</section>
+
+<section class="section" id="register">
+<h2>সদস্য নিবন্ধন</h2>
+<form onsubmit="event.preventDefault();alert('নিবন্ধনের ফর্মটি প্রস্তুত। তথ্য জমা দেওয়ার ব্যবস্থা শীঘ্রই যুক্ত হবে।');">
+<label>সম্পূর্ণ নাম</label>
+<input type="text" placeholder="আপনার নাম" required>
+
+<label>জন্মতারিখ</label>
+<input type="date" required>
+
+<label>লিঙ্গ</label>
+<select required>
+<option value="">নির্বাচন করুন</option>
+<option>পুরুষ</option>
+<option>মহিলা</option>
+</select>
+
+<label>মোবাইল নম্বর</label>
+<input type="tel" placeholder="মোবাইল নম্বর" required>
+
+<label>শিক্ষাগত যোগ্যতা</label>
+<input type="text" placeholder="শিক্ষাগত যোগ্যতা">
+
+<label>পেশা</label>
+<input type="text" placeholder="আপনার পেশা">
+
+<label>নিজের সম্পর্কে লিখুন</label>
+<textarea rows="4" placeholder="নিজের পরিচয়"></textarea>
+
+<button type="submit">নিবন্ধন করুন</button>
+</form>
+</section>
+
+<footer>
+<h3>বাংলার বন্ধন MATRIMONY</h3>
+<p>খবর সাঁকরাইল মিডিয়ার উদ্যোগ</p>
+<p>সত্যের খোঁজে</p>
+<p>© 2026 Banglar Bandhan. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
