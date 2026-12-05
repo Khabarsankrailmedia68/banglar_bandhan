@@ -182,7 +182,21 @@ footer{
 
 <label>নিজের সম্পর্কে লিখুন</label>
 <textarea rows="4" placeholder="নিজের পরিচয়"></textarea>
-
+<label>প্রোফাইল ছবি আপলোড করুন (বাধ্যতামূলক)</label>
+<input
+  type="file"
+  name="profile_photo"
+  accept="image/jpeg,image/png"
+  required
+>
+<label>অতিরিক্ত ছবি (সর্বোচ্চ ৫টি)</label>
+<input
+  type="file"
+  name="gallery_photos"
+  accept="image/jpeg,image/png"
+  multiple
+  onchange="if(this.files.length > 5){alert('সর্বোচ্চ ৫টি ছবি আপলোড করুন');this.value='';}"
+>
 <button type="submit">নিবন্ধন করুন</button>
 </form>
 </section>
