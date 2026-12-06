@@ -1,0 +1,12 @@
+name = "banglar-bandhan-new"
+main = "worker.js"
+compatibility_date = "2026-12-06"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "banglar-bandhan-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "banglar-bandhan-photos"
