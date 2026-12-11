@@ -7,6 +7,4 @@ binding = "DB"
 database_name = "banglar-bandhan-db"
 database_id ="8f9fd3ce-ad42-47be-88c4-0c7d9c5f4531"
 
-[[r2_buckets]]
-binding = "BUCKET"
-bucket_name = "banglar-bandhan-photos"
+
